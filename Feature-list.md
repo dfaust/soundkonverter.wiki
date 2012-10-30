@@ -20,4 +20,4 @@ Every time you install or remove backends soundKonverter will suggest optimizati
 * Possibility to integrate soundKonverter in other applications or scripts by using its command line interface
 * Data recovery in case of a crash
 
-For a list of supported backends and formats see [Supported backends and formats](Supported backends and formats)
+For a list of supported backends and formats see [Supported plugin and formats](Supported plugin and formats)

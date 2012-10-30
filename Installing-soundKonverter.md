@@ -63,10 +63,10 @@ this will - depending on the location of your local kde directory - result in so
 You can find soundKonverter packages for various distributions with a nice download interface and some instructions at:
 http://software.opensuse.org/download.html?project=home:HessiJames&package=soundkonverter
 
-#### openSUSE/SUSE
+#### openSUSE
 openSUSE users should either add the following installation source to yast: `http://download.opensuse.org/repositories/home:/HessiJames/<suse version>`  
 eg.: `http://download.opensuse.org/repositories/home:/HessiJames/openSUSE_12.2` for openSUSE 12.2.  
-Or add the KDE:Extra repository (includes a lot more KDE applications).  
+Or add the KDE:Extra repository (includes a lot [more KDE applications](https://build.opensuse.org/project/packages?project=KDE%3AExtra)).  
 eg.: `http://download.opensuse.org/repositories/KDE:/Extra/openSUSE_12.2` for openSUSE 12.2.  
 More information about openSUSE KDE repositories: http://en.opensuse.org/KDE_repositories
 

@@ -18,5 +18,6 @@ Or if you want to add a file that isn't supported, soundKonverter will tell you 
 * Possibility to configure which backend shall be used for which codec - or let soundKonverter optimize that for you.  
 Every time you install or remove backends soundKonverter will suggest optimizations if possible.
 * Possibility to integrate soundKonverter in other applications or scripts by using its command line interface
+* Data recovery in case of a crash
 
 For a list of supported backends and formats see [Supported backends and formats](Supported backends and formats)

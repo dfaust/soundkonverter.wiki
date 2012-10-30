@@ -1,4 +1,4 @@
-<center>![A screenshot of soundKonverter converting some files](convert-converting.png)</center>
+[[convert-converting.png|align=center]]
 
 soundKonverter is a frontend to various audio converters.
 

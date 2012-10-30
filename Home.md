@@ -7,7 +7,15 @@ The key features are:
 * ReplayGain calculation
 * CD ripping
 
-This wiki covers the following topics:  
+You can see a more detailed listing at [Feature list](Feature list)
+
+### Getting started
 [Installing soundKonverter](Installing soundKonverter)  
-[Supported backends and formats](Supported backends and formats)  
+[Installing backends](Installing backends)  
+[Converting files](Converting files)  
+
+### Advanced options
+[Advanced settings](Advanced settings)  
+
+### About soundKonverter
 [Reporting bugs](Reporting bugs)  

@@ -1,15 +1,18 @@
+The following plugins are part of soundKonverter. They enable the use of the listed formats through so called backends. Backends are programs doing the actual conversion in the background. In order to use them they must first be installed. See [Installing backends](Installing backends) for more details on this. Since you won't need all backends you can look through the tables to see which backends you really need.  
+File formats are printed bold if the plugin in the same row is the preferred one.
+
 ### Encoders and decoders
 
 <table width="100%">
   <tr>
-    <th width="20%">Backend</th>
+    <th width="20%">Plugin</th>
     <th>Encode</th>
     <th>Decode</th>
   </tr>
   <tr>
     <td>faac</td>
-    <td>aac, m4a</td>
-    <td>aac, m4a</td>
+    <td><b>aac</b>, <b>m4a</b></td>
+    <td><b>aac</b>, <b>m4a</b></td>
   </tr>
   <tr>
     <td>ffmpeg</td>
@@ -18,13 +21,13 @@
   </tr>
   <tr>
     <td>flac</td>
-    <td>flac</td>
-    <td>flac</td>
+    <td><b>flac</b></td>
+    <td><b>flac</b></td>
   </tr>
   <tr>
     <td>lame</td>
-    <td>mp3</td>
-    <td>mp2, mp3</td>
+    <td><b>mp3</b></td>
+    <td>mp2, <b>mp3</b></td>
   </tr>
   <tr>
     <td>mplayer</td>
@@ -48,8 +51,8 @@
   </tr>
   <tr>
     <td>vorbistools</td>
-    <td>ogg vorbis</td>
-    <td>ogg vorbis</td>
+    <td><b>ogg vorbis</b></td>
+    <td><b>ogg vorbis</b></td>
   </tr>
   <tr>
     <td>twolame</td>
@@ -102,7 +105,7 @@
 
 <table width="100%">
   <tr>
-    <th width="20%">Backend</th>
+    <th width="20%">Plugin</th>
     <th>Effects</th>
   </tr>
   <tr>
@@ -115,7 +118,7 @@
 
 <table width="100%">
   <tr>
-    <th width="20%">Backend</th>
+    <th width="20%">Plugin</th>
     <th>Formats</th>
   </tr>
   <tr>
@@ -148,7 +151,7 @@
 
 <table width="100%">
   <tr>
-    <th>Backend</th>
+    <th>Plugin</th>
   </tr>
   <tr>
     <td>cdparanoia</td>

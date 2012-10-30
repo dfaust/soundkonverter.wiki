@@ -1,4 +1,4 @@
-There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile_source), the second one is to [install a precompiled](#precompiled_packages) package suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own.
+There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile_source), the second one is to [install a precompiled package](#precompiled_packages) suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own.
 
 ### <a id="compile_source"></a>Compiling from sources
 

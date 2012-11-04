@@ -11,13 +11,13 @@ File formats are printed bold if the plugin in the same row is the preferred one
   </tr>
   <tr>
     <td>faac</td>
-    <td><b>aac</b>, <b>m4a</b></td>
-    <td><b>aac</b>, <b>m4a</b></td>
+    <td><b>aac<sup><a href="#foot_aac">1</a></sup></b>, <b>m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup></b></td>
+    <td><b>aac<sup><a href="#foot_aac">1</a></sup></b>, <b>m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup></b></td>
   </tr>
   <tr>
     <td>ffmpeg</td>
-    <td>ogg vorbis, mp3, flac, wma, aac, m4a, ac3, alac, mp2, amr nb</td>
-    <td>ogg vorbis, mp3, flac, wma, aac, ac3, alac, mp2, sad, als, amr nb, amr wb, ape, speex, m4a, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>
+    <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, amr nb</td>
+    <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, sad, als, amr nb, amr wb, ape, speex, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>
   </tr>
   <tr>
     <td>flac</td>
@@ -32,12 +32,12 @@ File formats are printed bold if the plugin in the same row is the preferred one
   <tr>
     <td>mplayer</td>
     <td></td>
-    <td>ogg vorbis, mp3, flac, wma, aac, ac3, alac, mp2, sad, als, amr nb, amr wb, ape, speex, m4a, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>
+    <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, sad, als, amr nb, amr wb, ape, speex, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>
   </tr>
   <tr>
     <td>neroaac</td>
-    <td>m4a</td>
-    <td>m4a</td>
+    <td>m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup></td>
+    <td>m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup></td>
   </tr>
   <tr>
     <td>timidity</td>
@@ -90,7 +90,7 @@ File formats are printed bold if the plugin in the same row is the preferred one
     <td>tta</td>
   </tr>
   <tr>
-    <td title="Available as of version 2.0.0">sox</td>
+    <td>sox<sup><a href="#foot_2.0.0">4</a></sup></td>
     <td></td>
     <td></td>
   </tr>
@@ -101,7 +101,7 @@ File formats are printed bold if the plugin in the same row is the preferred one
   </tr>
 </table>
 
-### Filters
+### Filters<sup><a href="#foot_2.0.0">4</a></sup>
 
 <table width="100%">
   <tr>
@@ -123,7 +123,7 @@ File formats are printed bold if the plugin in the same row is the preferred one
   </tr>
   <tr>
     <td>aacgain</td>
-    <td>aac, mp3</td>
+    <td>m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, mp3</td>
   </tr>
   <tr>
     <td>metaflac</td>
@@ -157,3 +157,8 @@ File formats are printed bold if the plugin in the same row is the preferred one
     <td>cdparanoia</td>
   </tr>
 </table>
+
+<a name="foot_aac"></a>1: A file containing an aac stream without a container  
+<a name="foot_m4a_aac"></a>2: An m4a container file with an aac stream; was referred to as "m4a" before version 2.0.0  
+<a name="foot_m4a_alac"></a>3: An m4a container file with an alac stream; was referred to as "alac" before version 2.0.0  
+<a name="foot_2.0.0"></a>4: Available as of version 2.0.0  

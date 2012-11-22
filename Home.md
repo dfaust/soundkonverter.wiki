@@ -7,7 +7,7 @@ The key features are:
 * Replay Gain calculation
 * CD ripping
 
-You can see a more detailed listing at [Feature list](wiki/Feature list)
+See [Feature list](wiki/Feature list) and [Supported plugins and formats](wiki/Supported plugins and formats) for more detailed information.
 
 ### Getting started
 [Installing soundKonverter](wiki/Installing soundKonverter)  

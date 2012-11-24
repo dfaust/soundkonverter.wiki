@@ -72,9 +72,10 @@ eg.: `http://download.opensuse.org/repositories/KDE:/Extra/openSUSE_12.2` for op
 More information about openSUSE KDE repositories: http://en.opensuse.org/KDE_repositories
 
 #### Ubuntu/Kubuntu/Debian
-Ubuntu/Debian Packages are also available at `http://download.opensuse.org/repositories/home:/HessiJames`
+Ubuntu/Debian Packages are also available at `http://download.opensuse.org/repositories/home:/HessiJames`.
 The packages in the xUbuntu repositories are suitable for Ubuntu as well as for all its derivatives (like Kubuntu).
-Quick installation guide:
+
+Quick installation guide:  
 Open the application launcher, start a terminal and enter the following commands (each line is one command, execute them by hitting [enter]):  
 _Note: Replace "xUbuntu_12.04" with your Ubuntu version_
 

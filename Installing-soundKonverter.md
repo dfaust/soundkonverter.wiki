@@ -10,6 +10,7 @@ soundKonverter will need the following packages to compile:
 * libkcddb (sometimes kdemultimedia) development package
 * gettext-tools
 * cmake
+
 All dependencies - and whether they are fulfilled - should be shown when running cmake.
 
 Then open a console and change to the soundKonverter source directory and execute the following commands:

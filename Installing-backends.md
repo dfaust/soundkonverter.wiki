@@ -29,6 +29,7 @@ There are some backends you won't find a package for. In order to install them y
 - mplayer: [http://www.mplayerhq.hu/](http://www.mplayerhq.hu/)
 - musepack: [http://musepack.net/](http://musepack.net/)
 - neroaac: [http://www.nero.com/eng/technologies-aac-codec.html](http://www.nero.com/eng/technologies-aac-codec.html), note: You need to enter an email address but it won't be checked.
+- opustools: [http://opus-codec.org/](http://opus-codec.org/)
 - shorten: [http://etree.org/shnutils/shorten/](http://etree.org/shnutils/shorten/)
 - sox: [http://sox.sourceforge.net/](http://sox.sourceforge.net/)
 - speex: [http://www.speex.org/](http://www.speex.org/)

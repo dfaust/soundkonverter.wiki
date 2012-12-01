@@ -2,7 +2,7 @@ soundKonverter is a so called frontend providing an easy to use graphical user i
 
 ### Using the package manager
 Some of the backends might be part of your linux distribution, some won't. And this differs between various distributions. So a good start is to check whether the backend you are trying to install is already provided by your distribution.  
-All linux distributions have a package manager. Start it and search for the backend you wish to install. If you can find it, then install it and you're done (don't forget to restart soundKonverter, though). Otherwise you will have to find a package somewhere else or install it manually.
+All linux distributions have a package manager. Start it and search for the backend you wish to install. Be sure to try different notations if you can't find it straightaway. If you can find it, then install it and you're done (don't forget to restart soundKonverter, though). Otherwise you will have to find a package somewhere else or install it manually.
 
 ### Finding additional package repositories
 Most linux distributions provide an additional package source where you can find multimedia packages that can't be provided by the distribution directly due to licensing issues. Some examples include:
@@ -15,12 +15,12 @@ You should find out whether your distribution provides such a repository because
 ### Installing backends manually
 There are some backends you won't find a package for. In order to install them you will need to go to their respective homepage and look for installation instructions:
 - aacgain: [http://aacgain.altosdesign.com/](http://aacgain.altosdesign.com/)
-- cdparanoia
+- cdparanoia: [http://www.xiph.org/paranoia/](http://www.xiph.org/paranoia/)
 - faac: [http://flac.sourceforge.net/](http://flac.sourceforge.net/)
 - ffmpeg: [http://ffmpeg.org/](http://ffmpeg.org/)
 - flac: [http://flac.sourceforge.net/](http://flac.sourceforge.net/)
-- flake
-- fluidsynth
+- flake: [http://flake-enc.sourceforge.net/](http://flake-enc.sourceforge.net/)
+- fluidsynth: [http://sourceforge.net/apps/trac/fluidsynth/](http://sourceforge.net/apps/trac/fluidsynth/)
 - lame: [http://lame.sourceforge.net/](http://lame.sourceforge.net/)
 - mac: [http://www.monkeysaudio.com/](http://www.monkeysaudio.com/)
 - metaflac: [http://flac.sourceforge.net/](http://flac.sourceforge.net/)
@@ -30,12 +30,12 @@ There are some backends you won't find a package for. In order to install them y
 - musepack: [http://musepack.net/](http://musepack.net/)
 - neroaac: [http://www.nero.com/eng/technologies-aac-codec.html](http://www.nero.com/eng/technologies-aac-codec.html), note: You need to enter an email address but it won't be checked.
 - shorten: [http://etree.org/shnutils/shorten/](http://etree.org/shnutils/shorten/)
-- sox
-- speex
-- timidity
+- sox: [http://sox.sourceforge.net/](http://sox.sourceforge.net/)
+- speex: [http://www.speex.org/](http://www.speex.org/)
+- timidity: [http://timidity.sourceforge.net/](http://timidity.sourceforge.net/)
 - ttaenc: [http://en.true-audio.com/](http://en.true-audio.com/)
-- twolame
-- vorbisgain
-- vorbistools
-- wavpack
-- wvgain
+- twolame: [http://www.twolame.org/](http://www.twolame.org/)
+- vorbisgain: [http://www.vorbis.com/](http://www.vorbis.com/)
+- vorbistools: [http://www.vorbis.com/](http://www.vorbis.com/)
+- wavpack: [http://www.wavpack.com/](http://www.wavpack.com/)
+- wvgain: [http://www.wavpack.com/](http://www.wavpack.com/)

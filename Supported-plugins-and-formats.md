@@ -90,14 +90,19 @@ File formats are printed bold if the plugin in the same row is the preferred one
     <td>tta</td>
   </tr>
   <tr>
-    <td>sox<sup><a href="#foot_2.0.0">4</a></sup></td>
-    <td></td>
-    <td></td>
+    <td>opustools<sup><a href="#foot_2.0.0">4</a></sup></td>
+    <td>opus</td>
+    <td>opus</td>
   </tr>
   <tr>
     <td>speex</td>
     <td>speex</td>
     <td>speex</td>
+  </tr>
+  <tr>
+    <td>sox<sup><a href="#foot_2.0.0">4</a></sup></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 

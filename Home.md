@@ -19,3 +19,4 @@ See [Feature list](wiki/Feature list) and [Supported plugins and formats](wiki/S
 
 ### About soundKonverter
 [Reporting bugs](wiki/Reporting bugs)  
+[Collaboration](wiki/Collaboration)  

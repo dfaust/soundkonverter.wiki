@@ -101,8 +101,8 @@ File formats are printed bold if the plugin in the same row is the preferred one
   </tr>
   <tr>
     <td>sox<sup><a href="#foot_2.0.0">4</a></sup></td>
-    <td></td>
-    <td></td>
+    <td>ogg vorbis, mp3, flac, mp2, 8svx, aiff, amr nb, amr wb</td>
+    <td>ogg vorbis, mp3, flac, mp2, 8svx, aiff, amr nb, amr wb</td>
   </tr>
 </table>
 

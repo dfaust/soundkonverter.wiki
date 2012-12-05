@@ -3,7 +3,8 @@ If you want to convert audio files with soundKonverter you will be asked which c
 ### "Simple" mode
 [[AddFiles1.png|align=center]]
 
-There are two kinds of codecs, lossy and lossless. Lossy codecs compress the audio data by removing parts of the audio stream that humans don't hear that good. The more data you remove the smaller the file size will be. You can define how much data should be removed by choosing the "Quality" from "Very low" to "Very high". The "Format" box will then only contain lossy codecs.
+There are two kinds of codecs, lossy and lossless. Lossy codecs compress the audio data by removing parts of the audio stream that humans don't hear that good. The more data you remove the smaller the file size will be. You can define how much data should be removed by choosing the "Quality" from "Very low" to "Very high". The "Format" selection will then only contain lossy codecs.  
+In order to access special codecs like speex or 8svx you need to select "User defined".
 
 **Be aware that by encoding a file with a lossy codec you will always loose quality. This is especially true if you convert from one lossy format to another. (See [generation loss](http://en.wikipedia.org/wiki/Generation_loss).)**
 
@@ -12,4 +13,5 @@ Lossless codecs don't remove data when compressing the audio stream. Therefor a 
 ### "Detailed" mode
 [[AddFiles2.png|align=center]]
 
-In the "Detailed" tab you can choose the conversion options in greater detail. If you don't know what to do, just use the "Simple" mode.
+In the "Detailed" tab you can choose the conversion options in greater detail. If you don't know what to do, just use the "Simple" mode.  
+Once you have chosen some conversion options you can save them for later as a profile using the save button on the lower right. You can access your saved profiles with either the load button on the lower right in the "Detailed" tab or the "Quality" selection in the "Simple" tab.

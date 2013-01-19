@@ -8,7 +8,7 @@ In order to access special codecs like speex or 8svx you need to select "User de
 
 **Be aware that by encoding a file with a lossy codec you will always loose quality. This is especially true if you convert from one lossy format to another. (See [generation loss](http://en.wikipedia.org/wiki/Generation_loss).)**
 
-Lossless codecs don't remove data when compressing the audio stream. Therefor a conversion won't lower the quality. The downside is that the file size is big compared to lossy codecs. Choose "Lossless" as "Quality" and choose codec you want to use.
+Lossless codecs don't remove data when compressing the audio stream. Therefor a conversion won't lower the quality. The downside is that the file size is big compared to lossy codecs. Choose "Lossless" as "Quality" and then the codec you want to use.
 
 ### "Detailed" mode
 [[AddFiles2.png|align=center]]

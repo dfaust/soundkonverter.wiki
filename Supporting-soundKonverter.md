@@ -1,4 +1,4 @@
-There are many ways by which you can support soundKonverter. Here are a few:
+There are many ways by which you can support soundKonverter. Mostly to motivate me - the developer. Here are a few:
 * Leave a nice comment at [http://kde-apps.org/content/show.php?content=29024](http://kde-apps.org/content/show.php?content=29024)
 * Spread the word
 * Write a wiki page about soundKonverter

@@ -77,7 +77,8 @@ The packages in the xUbuntu repositories are suitable for Ubuntu as well as for 
 
 Quick installation guide:  
 Open the application launcher, start a terminal and enter the following commands (each line is one command, execute them by hitting [enter]):  
-_Note: Replace "xUbuntu_12.04" with your Ubuntu version_
+_Note: Replace "xUbuntu_12.04" with your Ubuntu version_  
+_Note2: xUbuntu_12.10 packages aren't available right now, use the xUbuntu_12.04 packages instead_
 
     sudo -i
     wget http://download.opensuse.org/repositories/home:HessiJames/xUbuntu_12.04/Release.key

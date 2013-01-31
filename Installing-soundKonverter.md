@@ -92,3 +92,41 @@ _Note: Replace "xUbuntu_12.04" with your Ubuntu version_
 There are also CentOS and Fedora Packages available at the [openSUSE Build Service](https://build.opensuse.org/) but they are not tested, so please tell me if something is wrong with them.  
 If your distribution is not listed here, you should start an internet search, there might be precompiled packages for your distribution provided by somebody else.
 But make sure the source is trustworthy of course...!
+
+### Notes for packagers
+
+soundKonverter creates two files dynamically on run time. They should be removed by a script when uninstalling soundKonverter. Just add the script below to the postun/postrm section of your package.
+
+	# Remove files really unneeded and annoying after uninstalling soundkonverter
+
+	# run only if last instance gets removed
+	# rpm: 0
+	# deb: remove
+	if [ "$1" = "0" ] || [ "$1" = "remove" ]; then
+
+		# get min UID limit
+		MIN_UID=$(grep "^UID_MIN" "/etc/login.defs")
+		# get max UID limit
+		MAX_UID=$(grep "^UID_MAX" "/etc/login.defs")
+
+		# use awk to print if UID >= $MIN_UID and UID <= $MAX_UID and shell is not /sbin/nologin
+		USERS=`awk -F':' -v "min=${MIN_UID##UID_MIN}" -v "max=${MAX_UID##UID_MAX}" '{ if ( $3 >= min && $3 <= max && $7 != "/sbin/nologin" ) print $1 }' "/etc/passwd"`
+		USERS="root $USERS"
+
+		for USER in $USERS; do
+			echo "cleaning up local files for user $USER"
+			FILE=`sudo su -l $USER -c "kde4-config --path \"services\" --locate \"ServiceMenus/convert_with_soundkonverter.desktop\""`
+			if [ -n "$FILE" ]; then
+				echo "rm $FILE"
+				rm "$FILE"
+			fi
+			FILE=`sudo su -l $USER -c "kde4-config --path \"services\" --locate \"ServiceMenus/add_replaygain_with_soundkonverter.desktop\""`
+			if [ -n "$FILE" ]; then
+				echo "rm $FILE"
+				rm "$FILE"
+			fi
+		done
+
+	fi
+
+	exit 0

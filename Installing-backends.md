@@ -22,6 +22,7 @@ There are some backends you won't find a package for. In order to install them y
 - flake: [http://flake-enc.sourceforge.net/](http://flake-enc.sourceforge.net/)
 - fluidsynth: [http://sourceforge.net/apps/trac/fluidsynth/](http://sourceforge.net/apps/trac/fluidsynth/)
 - lame: [http://lame.sourceforge.net/](http://lame.sourceforge.net/)
+- libav: [http://libav.org/](http://libav.org/)
 - mac: [http://www.monkeysaudio.com/](http://www.monkeysaudio.com/)
 - metaflac: [http://flac.sourceforge.net/](http://flac.sourceforge.net/)
 - mp3gain: [http://mp3gain.sourceforge.net/](http://mp3gain.sourceforge.net/)

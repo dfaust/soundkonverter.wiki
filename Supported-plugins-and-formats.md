@@ -30,6 +30,11 @@ File formats are printed bold if the plugin in the same row is the preferred one
     <td>mp2, <b>mp3</b></td>
   </tr>
   <tr>
+    <td>libav</td>
+    <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, amr nb</td>
+    <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, sad, als, amr nb, amr wb, ape, speex, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>
+  </tr>
+  <tr>
     <td>mplayer</td>
     <td></td>
     <td>ogg vorbis, mp3, flac, wma, aac<sup><a href="#foot_aac">1</a></sup>, m4a/aac<sup><a href="#foot_m4a_aac">2</a></sup>, m4a/alac<sup><a href="#foot_m4a_alac">3</a></sup>, ac3, mp2, sad, als, amr nb, amr wb, ape, speex, mp1, musepack, shorten, tta, wavpack, ra, 3gp, rm, avi, mkv, ogv, mpeg, mov, mp4, flv, wmv, rv</td>

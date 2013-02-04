@@ -6,7 +6,7 @@
 * Calculate Replay Gain for many formats
 * Replay Gain tool for calculating and removing Replay Gain tags
 * Calculate Replay Gain for multiple files or file stets at once
-* Conversion and Replay Gain calculation is very scalable, the conversion of 100000 files or more is not a problem
+* Conversion and Replay Gain calculation is very scalable, the conversion of 10000 files or more is not a problem
 * Copy tags and covers when converting files (note: for ogg/METADATA_BLOCK_PICTURE, flac and asf/wma files, taglib 1.7 or higher is needed)
 * Rip multiple audio CDs at once
 * Retrieve audio CD information from CDDB and MusicBrainz

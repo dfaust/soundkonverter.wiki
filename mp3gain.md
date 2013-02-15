@@ -6,7 +6,7 @@ mp3gain has a unique feature to modify the audio stream of an audio file. This w
 
 #### Configure mp3gain
 You can enable the modification of the audio stream in the mp3gain configuration dialog by checking the "Modify audio stream" check box.
-[[mp3gain.png|align=center]]
+[[mp3gain-config.png|align=center]]
 
 #### Revert the modification
 In order to revert all changes, use the soundKonverter Replay Gain tool. Add your files to the file list and click the "Untag tagged" button.  

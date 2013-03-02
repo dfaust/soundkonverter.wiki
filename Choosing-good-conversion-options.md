@@ -1,4 +1,4 @@
-If you want to convert audio files with soundKonverter you will be asked which codec and which options to use.  soundKonverter provides to modes to set up conversion options, a "Simple" mode and a "Detailed" mode. You can switch between them by changing the tab in the conversion options window.
+If you want to convert audio files with soundKonverter you will be asked which codec and which options to use. soundKonverter provides two modes to set up conversion options, a "Simple" mode and a "Detailed" mode. You can switch between them by changing the tab in the conversion options window.
 
 ### "Simple" mode
 [[AddFiles1.png|align=center]]
@@ -15,3 +15,35 @@ Lossless codecs don't remove data when compressing the audio stream. Therefor a 
 
 In the "Detailed" tab you can choose the conversion options in greater detail. If you don't know what to do, just use the "Simple" mode.  
 Once you have chosen some conversion options you can save them for later as a profile using the save button on the lower right. You can access your saved profiles with either the load button on the lower right in the "Detailed" tab or the "Quality" selection in the "Simple" tab.
+
+### Output directory
+There are four modes for the output directory:
+
+* **By meta data:**  
+Name all converted files according to the specified pattern.  
+You can enter the output path for all files using wild-cards. Those are short strings that will be replaced by meta-data read from the audio files. All available wild-cards are listed below:  
+%a - Artist  
+%b - Album  
+%c - Comment  
+%d - Disc number  
+%g - Genre  
+%n - Track number  
+%p - Composer  
+%t - Title  
+%y - Year  
+%f - Original file name  
+.  
+You may parenthesize these wild-cards and surrounding characters with squared brackets ("[" and "]") so they will be ignored if the replacement value is empty.  
+E.g.: `/home/user/[%d - ]%a - %t` will only then include the disc number in the output file name if it is greater than zero.  
+In order to use squared brackets you will have to escape them with a backslash ("&#92;[" and "&#92;]").
+
+* **Source directory:**  
+Output all converted files into the same directory as the original files.
+
+* **Specify output directory:**  
+Output all converted files into the specified output directory.
+
+* **Copy directory structure:**  
+Copy the whole directory structure for all converted files.
+
+If you enter a directory that does not exist, soundKonverter will automatically create it.

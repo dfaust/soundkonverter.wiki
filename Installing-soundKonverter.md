@@ -32,6 +32,8 @@ In order to compile soundKonverter with debug information the commands will look
 Note: \`kde4-config --prefix\` should return the installation path of KDE. On some systems you might need to use kde-config.
 Or you can just define a path by yourself, "/usr" will be fine for most systems.
 
+In case you are using a multi-core CPU, you should append the -j option followed by the number of threads to use to the make command. E.g.: `make -j4` to use 4 threads.
+
 #### Un-Installating soundKonverter
 
 For uninstalling soundKonverter, open a console and change to the soundKonverter build directory.

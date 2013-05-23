@@ -168,6 +168,8 @@ File formats are printed bold if the plugin in the same row is the preferred one
   </tr>
 </table>
 
+***
+
 <a name="foot_aac"></a>1: A file containing an aac stream without a container  
 <a name="foot_m4a_aac"></a>2: An m4a container file with an aac stream; was referred to as "m4a" before version 2.0.0  
 <a name="foot_m4a_alac"></a>3: An m4a container file with an alac stream; was referred to as "alac" before version 2.0.0  

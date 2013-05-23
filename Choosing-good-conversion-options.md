@@ -32,6 +32,7 @@ You can enter the output path for all files using wild-cards. Those are short st
 %t - Title  
 %y - Year  
 %f - Original file name  
+%s - Path to the source directory<sup><a href="#foot_2.1.0">1</a></sup>  
 .  
 You may parenthesize these wild-cards and surrounding characters with squared brackets ("[" and "]") so they will be ignored if the replacement value is empty.  
 E.g.: `/home/user/[%d - ]%a - %t` will only then include the disc number in the output file name if it is greater than zero.  
@@ -47,3 +48,7 @@ Output all converted files into the specified output directory.
 Copy the whole directory structure for all converted files.
 
 If you enter a directory that does not exist, soundKonverter will automatically create it.
+
+***
+
+<a name="foot_2.1.0"></a>1: Available as of version 2.1.0  

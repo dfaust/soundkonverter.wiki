@@ -6,6 +6,7 @@ Other ways are leaving a comment at http://kde-apps.org/content/show.php?content
 ### Tips for creating a useful bug report
 Include the version number of soundKonverter you are using:  
 Click "Help" in the menu bar and select "About soundKonverter...", a new window will open and the version number will be shown at the top.
+
 [[soundKonverter-version.png|align=center]]
 
 #### If you have problems converting a file
@@ -18,6 +19,7 @@ The Log Viewer will now open in a new window.
 4. But the more important log is the log for the file you just tried to convert in step 1. To see that log, click on the combo box (drop down box) at the top of the Log Viewer window and select the file.
 5. To save a log to a file, click on the "Save to file..." button on the bottom of the Log Viewer.
 6. Attach latter or both log files to your bug report.
+
 [[LogViewer-error.png|align=center]]
 
 In case soundKonverter crashes and you can't save the conversion log file, you can make soundKonverter write log files directly to the hard drive. (disabled by default for performance reasons.)
@@ -28,6 +30,7 @@ After soundKonverter has crashed a new window should appear. It's KDE's crash ha
 Click on the tab "Developer Information" and wait a few seconds until the crash has been analyzed.
 You will see three stars at the upper right corner indicating how useful the crash report is.
 If all three stars are filled your crash report is very useful otherwise it might not help.
+
 [[soundKonverter-crash.png|align=center]]
 
 If you don't have three filled stars you can install some additional developer information:

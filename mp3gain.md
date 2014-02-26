@@ -6,6 +6,7 @@ mp3gain has a unique feature to modify the audio stream of an audio file. This w
 
 #### Configure mp3gain
 You can enable the modification of the audio stream in the mp3gain configuration dialog by checking the "Modify audio stream" check box.
+
 [[mp3gain-config.png|align=center]]
 
 #### Revert the modification

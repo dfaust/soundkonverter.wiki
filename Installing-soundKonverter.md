@@ -73,7 +73,7 @@ Or add the KDE:Extra repository (includes a lot [more KDE applications](https://
 eg.: `http://download.opensuse.org/repositories/KDE:/Extra/openSUSE_12.2` for openSUSE 12.2.  
 More information about openSUSE KDE repositories: http://en.opensuse.org/KDE_repositories
 
-#### Ubuntu/Kubuntu/Debian
+#### Ubuntu / Kubuntu / Debian
 Ubuntu/Debian Packages are also available at `http://download.opensuse.org/repositories/home:/HessiJames`.
 The packages in the xUbuntu repositories are suitable for Ubuntu as well as for all its derivatives (like Kubuntu).
 
@@ -89,6 +89,10 @@ _Note2: xUbuntu_12.10 packages aren't available right now, use the xUbuntu_12.04
     echo 'deb http://download.opensuse.org/repositories/home:HessiJames/xUbuntu_12.04/ /' >> /etc/apt/sources.list
     apt-get update
     apt-get install soundkonverter
+
+#### OpenMandriva / ROSA Desktop Fresh
+
+soundKonverter rpms can be found in the contrib repository. You can install it by executing: `urpmi soundkonverter`
 
 #### Others
 

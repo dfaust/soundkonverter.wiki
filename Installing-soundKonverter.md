@@ -1,6 +1,6 @@
-There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile_source), the second one is to [install a precompiled package](#precompiled_packages) suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own.
+There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile-source), the second one is to [install a precompiled package](#precompiled-packages) suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own.
 
-### <a id="compile_source"></a>Compiling from sources
+### <a id="compile-source"></a>Compiling from sources
 
 First you should make sure that all dependencies are installed.
 soundKonverter will need the following packages to compile:
@@ -61,7 +61,7 @@ this will - depending on the location of your local kde directory - result in so
     rm ~/.kde4/share/kde4/services/ServiceMenus/convert_with_soundkonverter.desktop
 
 
-### <a id="precompiled_packages"></a>Precompiled Packages
+### <a id="precompiled-packages"></a>Precompiled Packages
 
 You can find soundKonverter packages for various distributions with a nice download interface and some instructions at:
 http://software.opensuse.org/download.html?project=home:HessiJames&package=soundkonverter

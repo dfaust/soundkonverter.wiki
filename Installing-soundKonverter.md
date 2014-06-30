@@ -73,6 +73,13 @@ Or add the KDE:Extra repository (includes a lot [more KDE applications](https://
 eg.: `http://download.opensuse.org/repositories/KDE:/Extra/openSUSE_12.2` for openSUSE 12.2.  
 More information about openSUSE KDE repositories: http://en.opensuse.org/KDE_repositories
 
+Quick installation guide:  
+Open the application launcher, start a terminal and enter the following commands (each line is one command, execute them by hitting [enter]):  
+_Note: Replace "openSUSE_13.1" with your openSUSE version_  
+
+    zypper addrepo --refresh http://download.opensuse.org/repositories/home:/HessiJames/openSUSE_13.1 soundKonverter
+    zypper install soundkonverter
+
 #### Ubuntu / Kubuntu / Debian
 Ubuntu/Debian Packages are also available at `http://download.opensuse.org/repositories/home:/HessiJames`.
 The packages in the xUbuntu repositories are suitable for Ubuntu as well as for all its derivatives (like Kubuntu).

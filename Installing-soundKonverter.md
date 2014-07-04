@@ -66,6 +66,11 @@ this will - depending on the location of your local kde directory - result in so
 You can find soundKonverter packages for various distributions with a nice download interface and some instructions at:
 http://software.opensuse.org/download.html?project=home:HessiJames&package=soundkonverter
 
+#### Fedora
+Fedora 19+ users please use yum to install:
+
+    yum install soundkonverter
+
 #### openSUSE
 openSUSE users should either add the following installation source to yast: `http://download.opensuse.org/repositories/home:/HessiJames/<suse version>`  
 eg.: `http://download.opensuse.org/repositories/home:/HessiJames/openSUSE_12.2` for openSUSE 12.2.  
@@ -103,7 +108,7 @@ soundKonverter rpms can be found in the contrib repository. You can install it b
 
 #### Others
 
-There are also CentOS and Fedora Packages available at the [openSUSE Build Service](https://build.opensuse.org/) but they are not tested, so please tell me if something is wrong with them.  
+There are also CentOS Packages available at the [openSUSE Build Service](https://build.opensuse.org/) but they are not tested, so please tell me if something is wrong with them.  
 If your distribution is not listed here, you should start an internet search, there might be precompiled packages for your distribution provided by somebody else.
 But make sure the source is trustworthy of course...!
 

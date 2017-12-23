@@ -20,4 +20,3 @@ See [Feature list](Feature-list) and [Supported plugins and formats](Supported-p
 ### About soundKonverter
 [Reporting bugs](Reporting-bugs)  
 [Collaboration](Collaboration)  
-[Supporting soundKonverter](Supporting-soundKonverter)  

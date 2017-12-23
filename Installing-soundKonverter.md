@@ -3,13 +3,7 @@ There are two possible ways to install soundKonverter. The first one is to [comp
 ### <a id="compile-source"></a>Compiling from sources
 
 First you should make sure that all dependencies are installed.
-soundKonverter will need the following packages to compile:
-* kde development packages version 4.4 or higher
-* taglib development package version 1.4 or higher
-* cdparanoia development package
-* libkcddb (sometimes kdemultimedia) development package
-* gettext-tools
-* cmake
+Have a look at [the .spec file](https://build.opensuse.org/package/view_file/KDE:Extra/soundkonverter/soundkonverter.spec) to see what's required.
 
 All dependencies - and whether they are fulfilled - should be shown when running cmake.
 
@@ -17,19 +11,19 @@ Then open a console and change to the soundKonverter source directory and execut
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=`kde4-config --prefix` ..
+    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` ..
     make
     sudo make install
 
-In order to compile soundKonverter with debug information the commands will look like this:
+In order to compile soundKonverter with debug information, the commands will look like this:
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=`kde4-config --prefix` -DCMAKE_BUILD_TYPE=debugfull ..
+    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` -DCMAKE_BUILD_TYPE=debugfull ..
     make
     sudo make install
 
-Note: \`kde4-config --prefix\` should return the installation path of KDE. On some systems you might need to use kde-config.
+Note: \`kf5-config --prefix\` should return the installation path of KDE.
 Or you can just define a path by yourself, "/usr" will be fine for most systems.
 
 In case you are using a multi-core CPU, you should append the -j option followed by the number of threads to use to the make command. E.g.: `make -j4` to use 4 threads.
@@ -48,22 +42,15 @@ or
 
 In order to remove the soundKonverter configuration and kde integration, run the following commands:
 
-    rm `kde4-config --localprefix`share/config/soundkonverterrc
-    rm -r `kde4-config --localprefix`share/apps/soundkonverter
-    rm `kde4-config --localprefix`share/kde4/services/ServiceMenus/add_replaygain_with_soundkonverter.desktop
-    rm `kde4-config --localprefix`share/kde4/services/ServiceMenus/convert_with_soundkonverter.desktop
-
-this will - depending on the location of your local kde directory - result in something like:
-
-    rm ~/.kde4/share/config/soundkonverterrc
-    rm -r ~/.kde4/share/apps/soundkonverter
-    rm ~/.kde4/share/kde4/services/ServiceMenus/add_replaygain_with_soundkonverter.desktop
-    rm ~/.kde4/share/kde4/services/ServiceMenus/convert_with_soundkonverter.desktop
+    rm ~/.config/soundkonverterrc
+    rm -r ~/.local/share/soundkonverter
+    rm ~/.local/share/kservices5/ServiceMenus/add_replaygain_with_soundkonverter.desktop
+    rm ~/.local/share/kservices5/ServiceMenus/convert_with_soundkonverter.desktop
 
 
 ### <a id="precompiled-packages"></a>Precompiled Packages
 
-You can find soundKonverter packages for various distributions with a nice download interface and some instructions at:
+You can find soundKonverter packages for opensuse with some instructions at:
 http://software.opensuse.org/download.html?project=home:HessiJames&package=soundkonverter
 
 #### openSUSE

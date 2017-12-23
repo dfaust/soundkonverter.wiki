@@ -7,17 +7,17 @@ The key features are:
 * Replay Gain calculation
 * CD ripping
 
-See [Feature list](wiki/Feature list) and [Supported plugins and formats](wiki/Supported plugins and formats) for more detailed information.
+See [Feature list](../Feature-list) and [Supported plugins and formats](../Supported-plugins-and-formats) for more detailed information.
 
 ### Getting started
-[Installing soundKonverter](wiki/Installing soundKonverter)  
-[Installing backends](wiki/Installing backends)  
-[Converting files](wiki/Converting files)  
+[Installing soundKonverter](../Installing-soundKonverter)  
+[Installing backends](../Installing-backends)  
+[Converting files](../Converting-files)  
 
 ### Advanced options
-[Advanced settings](wiki/Advanced settings)  
+[Advanced settings](../Advanced-settings)  
 
 ### About soundKonverter
-[Reporting bugs](wiki/Reporting bugs)  
-[Collaboration](wiki/Collaboration)  
-[Supporting soundKonverter](wiki/Supporting soundKonverter)  
+[Reporting bugs](../Reporting-bugs)  
+[Collaboration](../Collaboration)  
+[Supporting soundKonverter](../Supporting-soundKonverter)  

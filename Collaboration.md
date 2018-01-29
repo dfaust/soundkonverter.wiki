@@ -1,6 +1,6 @@
 ### Translations
 
-If you wish to translate soundKonverter to your native language you can request a new translation at [https://www.transifex.net/projects/p/soundkonverter](https://www.transifex.net/projects/p/soundkonverter).
+If you wish to translate soundKonverter to your native language you can request a new translation at [https://www.transifex.com/hessijames/soundkonverter/](https://www.transifex.com/hessijames/soundkonverter/).
 
 ### Patches
 

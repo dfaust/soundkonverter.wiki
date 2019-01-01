@@ -4,7 +4,9 @@ There are two possible ways to install soundKonverter. The first one is to [comp
 
 First you should make sure that all dependencies are installed.
 Have a look at [the .spec file](https://build.opensuse.org/package/view_file/KDE:Extra/soundkonverter/soundkonverter.spec) to see what's required.
+
 For Ubuntu-like distributions you can install these:
+
 `sudo apt-get install kdemultimedia-dev libcdparanoia-dev libkf5i18 libkf5kdelibs4support-dev libkf5kio-dev libkf5xmlgui-dev libtag1-dev`
 
 All dependencies - and whether they are fulfilled - should be shown when running cmake.

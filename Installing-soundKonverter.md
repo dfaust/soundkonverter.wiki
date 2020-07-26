@@ -15,7 +15,7 @@ Then open a console and change to the soundKonverter source directory and execut
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` ..
+    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` ../src
     make
     sudo make install
 
@@ -23,7 +23,7 @@ In order to compile soundKonverter with debug information, the commands will loo
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` -DCMAKE_BUILD_TYPE=debugfull ..
+    cmake -DCMAKE_INSTALL_PREFIX=`kf5-config --prefix` -DCMAKE_BUILD_TYPE=debugfull ../src
     make
     sudo make install
 

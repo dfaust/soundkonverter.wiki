@@ -15,6 +15,7 @@ You should find out whether your distribution provides such a repository because
 Ubuntu distribution contains following packages, all can be installed by following apt command:
 
 `apt install cdparanoia faac ffmpeg flac flake fluidsynth lame musepack-tools mplayer sox speex timidity twolame vorbisgain wavpack`
+
 For aacgain, libav, mac, mp3gain, musepack, neroaac, opustools, shorten, ttaenc or vorbistools you will most probably need to build them from their sources.
 
 ### Installing backends manually

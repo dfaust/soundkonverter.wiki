@@ -12,6 +12,10 @@ Most linux distributions provide an additional package source where you can find
 
 You should find out whether your distribution provides such a repository because you will find much more packages there useful beyond soundKonverter.
 
+Ubuntu distribution contains following packages, all can be installed by following apt command:
+`apt install cdparanoia faac ffmpeg flac flake fluidsynth lame musepack-tools mplayer sox speex timidity twolame vorbisgain wavpack`
+For aacgain, libav, mac, mp3gain, musepack, neroaac, opustools, shorten, ttaenc or vorbistools you will most probably need to build them from their sources.
+
 ### Installing backends manually
 There are some backends you won't find a package for. In order to install them you will need to go to their respective homepage and look for installation instructions:
 - aacgain: [http://aacgain.altosdesign.com/](http://aacgain.altosdesign.com/)

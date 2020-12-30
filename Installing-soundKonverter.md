@@ -1,4 +1,6 @@
-There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile-source), the second one is to [install a precompiled package](#precompiled-packages) suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own.
+There are two possible ways to install soundKonverter. The first one is to [compile it from its sources](#compile-source), the second one is to [install a precompiled package](#precompiled-packages) suitable for your distribution. Usually installing a precompiled package is easier than compiling it on your own. However, these days it seems no package maintainers are releasing packages for current distribution releases, and there are no new soundKonverter source releases as well, so the best option would be just to clone git repository using command (ensure git package is installed first):
+
+`git clone https://github.com/dfaust/soundkonverter.git`
 
 ### <a id="compile-source"></a>Compiling from sources
 
@@ -7,11 +9,11 @@ Have a look at [the .spec file](https://build.opensuse.org/package/view_file/KDE
 
 For Ubuntu-like distributions you can install these:
 
-`sudo apt-get install kdemultimedia-dev libcdparanoia-dev libkf5i18 libkf5kdelibs4support-dev libkf5kio-dev libkf5xmlgui-dev libtag1-dev`
+`sudo apt-get install libcdparanoia-dev libkf5kdelibs4support-dev libkf5kio-dev libkf5xmlgui-dev libtag1-dev build-essential cmake extra-cmake-modules gettext libphonon4qt5-dev libkf5cddb-dev`
 
 All dependencies - and whether they are fulfilled - should be shown when running cmake.
 
-Then open a console and change to the soundKonverter source directory and execute the following commands:
+Then open a console and change to the soundKonverter root source directory (not src sub-directory) and execute the following commands:
 
     mkdir build
     cd build
